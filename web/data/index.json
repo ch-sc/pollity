@@ -1,11 +1,11 @@
 {
- "scraped_at": "2026-11-28T15:38:40Z",
+ "scraped_at": "2026-11-29T15:39:45Z",
  "regions": [
   {
    "key": "bund",
    "name": "Bund (Bundestagswahl)",
    "level": "federal",
-   "polls": 6211,
+   "polls": 6213,
    "institutes": [
     "Allensbach",
     "Forsa",
@@ -33,7 +33,7 @@
     "Rechte"
    ],
    "first_poll": "1998-01-16",
-   "last_poll": "2026-11-27",
+   "last_poll": "2026-11-29",
    "last_election": "2025-02-23"
   },
   {

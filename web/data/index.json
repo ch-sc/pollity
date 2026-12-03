@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-02T02:49:06Z",
+ "scraped_at": "2026-12-03T07:37:16Z",
  "regions": [
   {
    "key": "bund",
@@ -110,7 +110,7 @@
    "key": "berlin",
    "name": "Berlin",
    "level": "state",
-   "polls": 444,
+   "polls": 445,
    "institutes": [
     "Forsa",
     "Forschungsgruppe Wahlen",
@@ -133,7 +133,7 @@
     "BSW"
    ],
    "first_poll": "1998-03-19",
-   "last_poll": "2026-10-08",
+   "last_poll": "2026-12-02",
    "last_election": "2026-09-20"
   },
   {
@@ -500,7 +500,7 @@
    "key": "schleswig-holstein",
    "name": "Schleswig-Holstein",
    "level": "state",
-   "polls": 110,
+   "polls": 111,
    "institutes": [
     "Forsa",
     "Forschungsgruppe Wahlen",
@@ -525,7 +525,7 @@
     "PIRATEN"
    ],
    "first_poll": "1993-12-01",
-   "last_poll": "2026-07-14",
+   "last_poll": "2026-12-03",
    "last_election": "2022-05-08"
   },
   {

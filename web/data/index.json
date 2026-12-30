@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-29T15:08:48Z",
+ "scraped_at": "2026-12-30T14:28:50Z",
  "regions": [
   {
    "key": "bund",
@@ -339,7 +339,7 @@
    "key": "nrw",
    "name": "Nordrhein-Westfalen",
    "level": "state",
-   "polls": 280,
+   "polls": 281,
    "institutes": [
     "Forsa",
     "Forschungsgruppe Wahlen",
@@ -365,7 +365,7 @@
     "PIRATEN"
    ],
    "first_poll": "1998-05-28",
-   "last_poll": "2026-11-15",
+   "last_poll": "2026-12-29",
    "last_election": "2022-05-15"
   },
   {
